@@ -1,18 +1,18 @@
 {
   "window": 300,
   "data_info": {
-    "n_issues": 8832,
+    "n_issues": 8833,
     "first": "2002001",
-    "last": "2026324"
+    "last": "2026325"
   },
   "pool_size": 40740975,
   "main": {
     "name": "1*d2+1*sum3+3*gpr+30",
-    "pair": "24",
+    "pair": "35",
     "rate": 1.0,
     "hits": 300,
     "conf": 17,
-    "next_pair": "24"
+    "next_pair": "35"
   },
   "rate": 100.0
 }
