@@ -617,3 +617,4 @@ issue,pair,prev_issue,prev_draw,draw,formula_main,formula_backup,hit,status,sour
 2026350,01,2026349,902,093,1*d2+1*sum3+3*gpr+30,,1,hit,live,2026-12-30 05:06,2026-12-31 07:49
 2026351,09,2026350,093,032,3*P+3*sp+1*bh+35,,1,hit,live,2026-12-31 07:49,2027-01-01 04:49
 2026352,13,2026351,032,,1*d2+1*sum3+3*gpr+30,,,pending,live,2027-01-01 04:49,
+2027002,58,2027001,700,,1*d2+1*sum3+3*gpr+30,,,pending,live,2027-01-02 05:12,

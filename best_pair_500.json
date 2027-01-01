@@ -1,18 +1,18 @@
 {
   "window": 500,
   "data_info": {
-    "n_issues": 8859,
+    "n_issues": 8860,
     "first": "2002001",
-    "last": "2026351"
+    "last": "2027001"
   },
   "pool_size": 40740975,
   "main": {
     "name": "2*s2+2*gp+3*go+27",
-    "pair": "03",
+    "pair": "37",
     "rate": 0.992,
     "hits": 496,
-    "conf": 23,
-    "next_pair": "03"
+    "conf": 24,
+    "next_pair": "37"
   },
   "rate": 99.2
 }
